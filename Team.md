@@ -3,10 +3,15 @@
 
 
 ## Team Members
+1. Alex Shimanovich
+2. Ofek Barazani
+3. Dor Ben Yehuda
+4. Or Cohen
+5. David Recanati
   
 ## Client
 
-### Other stakeholders in the project
+The Rehabilitation department in Hadasa Mount Scopus, Jerusalem.
 
 - Course team
 
@@ -18,5 +23,5 @@
 
 ## Team Communication
 
-We discuss development at our [gitter channel]
+We discuss development at our [gitter channel](https://gitter.im/Hadasa-Rehabilitation/Lobby)
 
