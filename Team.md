@@ -13,8 +13,6 @@
 
 The Rehabilitation department in Hadasa Mount Scopus, Jerusalem.
 
-- Course team
-
 ## Team Values
 
 0. ...
@@ -24,4 +22,5 @@ The Rehabilitation department in Hadasa Mount Scopus, Jerusalem.
 ## Team Communication
 
 We discuss development at our [gitter channel](https://gitter.im/Hadasa-Rehabilitation/Lobby)
+And via mails and WhatsUp App.
 
