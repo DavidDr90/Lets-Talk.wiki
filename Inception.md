@@ -25,7 +25,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 We deploy are code using [Google Fiarebase](https://firebase.google.com/)
  
 ### Version Control
-We maintain our code using GitHub system.
+We maintain our code using [GitHub](https://github.com/DavidDr90/Hadasa-Rehabilitation) system.
 
 ### Coding Convention
 We will use the OO coding style like in Java.
