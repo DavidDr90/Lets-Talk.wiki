@@ -22,7 +22,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 ### Tools
 
 ### Deployment
-We deploy are code using [Google Fiarebase](http://www.fiarebase.google.com.
+We deploy are code using [Google Fiarebase](https://firebase.google.com/)
  
 ### Version Control
 We maintain our code using GitHub system.
