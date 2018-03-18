@@ -22,10 +22,13 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 ### Tools
 
 ### Deployment
-
+We deploy are code using [Google Fiarebase](http://www.fiarebase.google.com.
+ 
 ### Version Control
+We maintain our code using GitHub system.
 
 ### Coding Convention
+We will use the OO coding style like in Java.
 
 ### Initial Architecture
 
