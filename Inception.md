@@ -1,6 +1,8 @@
 # Project Inception / Planning Page
 
 ### Process
+_need to change_
+
 We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
 
 ### Initial Feature List
