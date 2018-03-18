@@ -11,7 +11,7 @@
   
 ## Client
 
-The Rehabilitation department in Hadasa Mount Scopus, Jerusalem.
+The Rehabilitation department in Hadasa Hospital in Mount Scopus, Jerusalem.
 
 ## Team Values
 
