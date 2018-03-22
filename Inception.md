@@ -31,7 +31,8 @@ _need to change_
 ### Real Table
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | Lack of communication between team members. | Medium | Use both Face-to-Face meeting, WhatsUp group and online chat to communicate between the group members. Schedule at least three meeting to go over the products of each group member.
+| 1 | Lack of communication between team members. | Medium | Use both Face-to-Face meeting, WhatsApp group and online chat to communicate between the group members. Schedule at least three meeting to go over the products of each group member.
+| 2 | Project scope extends beyond course limits. | High | Reach complete understanding between client, project team and course management regarding expectations, abilities and project requirements. 
 
 <br/>
 
