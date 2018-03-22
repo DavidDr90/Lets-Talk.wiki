@@ -32,7 +32,8 @@ _need to change_
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
 | 1 | Lack of communication between team members. | Medium | Use both Face-to-Face meeting, WhatsApp group and online chat to communicate between the group members. Schedule at least three meeting to go over the products of each group member.
-| 2 | Project scope extends beyond course limits. | High | Reach complete understanding between client, project team and course management regarding expectations, abilities and project requirements. 
+| 2 | Project scope extends beyond course limits. | High | Reach complete understanding between client, project team and course management regarding expectations, abilities and project requirements.
+| 3 | Working with new tools in an unfamiliar environment | Medium | Getting familiar with the software tools used for development by attending classes, hands down experience, and various tutorials. 
 
 <br/>
 
