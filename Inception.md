@@ -50,7 +50,7 @@ We maintain our code using [GitHub](https://github.com/DavidDr90/Hadasa-Rehabili
 We will use the OO coding style like in Java.
 
 ### Initial Architecture
-![DeploymentDiagram1.0](http://tinypic.com?ref=rw83o0)
+![DeploymentDiagram1.0](Hadasa-Rehabilitation/images/Diagram1.0.gif)
 
 ### Testing Strategy
 
