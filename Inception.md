@@ -34,7 +34,8 @@ _need to change_
 | 1 | Lack of communication between team members. | Medium | Use both Face-to-Face meeting, WhatsApp group and online chat to communicate between the group members. Schedule at least three meeting to go over the products of each group member.
 | 2 | Project scope extends beyond course limits. | High | Reach complete understanding between client, project team and course management regarding expectations, abilities and project requirements.
 | 3 | Working with new tools in an unfamiliar environment | Medium | Getting familiar with the software tools used for development by attending classes, hands down experience, and various tutorials. 
-
+| 4 | Change requirements | Medium | The client changes its requirements in such a way that puts endanger the termination at time of the project.
+| 5 | Incorrect system size assessment | High | Because of lack of communication between team members and the client, The system might be more complex and bigger than we thought at first.
 <br/>
 
 ## Development
