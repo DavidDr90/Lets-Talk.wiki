@@ -1,17 +1,19 @@
 # Project Inception / Planning Page
 
 ### Process
-_need to change_
-
-We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
+We are using Agile method, Scrum.
+We will work and check our product and ask the customer for each step of development. 
 
 ### Initial Feature List
-_need to change_
 
-0.
+1. The application will get input, as text or click on image and it will write or show the image on the screen.
+2. Output can be with voice and not only shown by image / words.
+
 
 ### Initial Planning
-_need to change_
+1. Comfortable GUI that easly can be used by everyone.
+2. Usage that solve the misscommunication that Aphasia people have. The user insert input and the output should be shown to the partner that the user is communicating with.
+
 
 ### Risk Management
 _need to change_
@@ -39,10 +41,13 @@ _need to change_
 <br/>
 
 ## Development
-_need to change_
+We are going to develop this product with Angular2.
+This type of technology will work on Smartphones, Tablets and PC's.
 
 ### Tools
-_need to change_
+1.Angular2
+2.Database
+3.Firebase (for deployment and maybe for DB services).
 
 ### Deployment
 We deploy are code using [Google Fiarebase](https://firebase.google.com/)
@@ -57,7 +62,9 @@ We will use the OO coding style like in Java.
 ![DeploymentDiagram1.0](http://tinypic.com?ref=rw83o0)
 
 ### Testing Strategy
-_need to change_
+
+1. Every develop step will be tested in automated testing scripts.
+2. The team will write tests before writing the modules and check the modules with those tests.
 
 e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
 
