@@ -46,11 +46,11 @@ This type of technology will work on Smartphones, Tablets and PC's.
 
 ### Tools
 
-1.Angular2
+1. Angular2
 
-2.Database
+2. Database
 
-3.Firebase (for deployment and maybe for DB services).
+3. Firebase (for deployment and maybe for DB services).
 
 ### Deployment
 We deploy are code using [Google Fiarebase](https://firebase.google.com/)
