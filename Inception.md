@@ -66,9 +66,7 @@ We will use the OO coding style like in Java.
 
 ### Testing Strategy
 
-1. Every develop step will be tested in automated testing scripts.
+1. Every develop step will be tested in automated unit testing scripts.
 2. The team will write tests before writing the modules and check the modules with those tests.
-
-e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
 
 
