@@ -54,9 +54,7 @@ We maintain our code using [GitHub](https://github.com/DavidDr90/Hadasa-Rehabili
 We will use the OO coding style like in Java.
 
 ### Initial Architecture
-_need to change_
-
-![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
+![DeploymentDiagram1.0](https://ibb.co/izzUkS)
 
 ### Testing Strategy
 _need to change_
