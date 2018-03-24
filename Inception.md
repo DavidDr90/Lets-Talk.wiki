@@ -45,8 +45,11 @@ We are going to develop this product with Angular2.
 This type of technology will work on Smartphones, Tablets and PC's.
 
 ### Tools
+
 1.Angular2
+
 2.Database
+
 3.Firebase (for deployment and maybe for DB services).
 
 ### Deployment
