@@ -8,6 +8,7 @@ We will work and check our product and ask the customer for each step of develop
 
 1. The application will get input, as text or click on image and it will write or show the image on the screen.
 2. Output can be with voice and not only shown by image / words.
+3. The application should be able to work on smartphones, tablets and pc.
 
 
 ### Initial Planning
@@ -54,6 +55,7 @@ We will use the OO coding style like in Java.
 ### Testing Strategy
 
 1. Every develop step will be tested in automated unit testing scripts.
+
 2. The team will write tests before writing the modules and check the modules with those tests.
 
 
