@@ -16,21 +16,7 @@ We will work and check our product and ask the customer for each step of develop
 
 
 ### Risk Management
-_need to change_
 
-**_Table Template_**
-
-|   | Risk | Severity | Response |
-|---|------|----------|----------|
-| 1 | Competitors | High | Work first on new feature |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | Low | Diversity will help us overcome problems |
-
-<br/>
-
-------------------------------------------
-
-### Real Table
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
 | 1 | Lack of communication between team members. | Medium | Use both Face-to-Face meeting, WhatsApp group and online chat to communicate between the group members. Schedule at least three meeting to go over the products of each group member.
