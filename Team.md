@@ -14,10 +14,19 @@
 The Rehabilitation department in Hadasa Hospital in Mount Scopus, Jerusalem.
 
 ## Team Values
+### Together we'll do something special
+We are a very varied group that has developed during the course of our studies. Each group member comes from a different background, a different place of residence, different interests and even different ages.
+Our common denominator is school and especially this project.
 
-0. ...
-0. ...
-0. ...
+## Stakeholders
+
+Aphasia patients and their caregivers.
+
+## Team Values
+
+-Rsponsibility
+-Discipline
+-Teamwork and membership
 
 ## Team Communication
 
