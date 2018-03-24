@@ -2,7 +2,7 @@
 
 ### Process
 We are using Agile method, Scrum.
-We will work and check our product and ask the customer for each step of development. 
+We will work and check our product and ask the customer for each step of development, get his oppinion and change our product as the expections.
 
 ### Initial Feature List
 
