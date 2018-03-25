@@ -31,5 +31,5 @@ Aphasia patients and their caregivers.
 
 ## Team Communication
 
-We discuss development at our [gitter channel](https://gitter.im/Hadasa-Rehabilitation/Lobby), via mails and WhatsUp App and one weekly group meeting.
+We discuss development at our [gitter channel](https://gitter.im/Hadasa-Rehabilitation/Lobby), via mails and WhatsUp App and in one weekly group meeting.
 
