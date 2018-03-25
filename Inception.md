@@ -1,7 +1,7 @@
 # Project Inception / Planning Page
 
 ### Process
-We are using Agile method, Scrum.
+We are using Agile method, Scrum.<br/>
 We will work and check our product and ask the customer for each step of development, get his oppinion and change our product as the expections.
 
 ### Initial Feature List
@@ -23,7 +23,7 @@ We will work and check our product and ask the customer for each step of develop
 | 1 | Lack of communication between team members. | Medium | Use both Face-to-Face meeting, WhatsApp group and online chat to communicate between the group members. Schedule at least three meeting to go over the products of each group member.
 | 2 | Project scope extends beyond course limits. | High | Reach complete understanding between client, project team and course management regarding expectations, abilities and project requirements.
 | 3 | Working with new tools in an unfamiliar environment | Medium | Getting familiar with the software tools used for development by attending classes, hands down experience, and various tutorials. 
-| 4 | Change requirements | Medium | The client changes its requirements in such a way that puts endanger the termination at time of the project or defines the project as not meeting client's requirements.
+| 4 | Change requirements | Medium | The client changes its requirements in such a way that shifts the timetable of the project or defines the project as not meeting client's requirements.
 | 5 | Incorrect system size assessment | High | Because of lack of communication between team members and the client, The system might be more complex and bigger than we thought at first.
 | 6 | Communicating with the customer | Medium | The customer is busy and it can cause delay on development, if the product is as expected or not. the answers can be delayed and it will influence the whole project.
 | 7 | Incorrect estimates of response time | Medium  | Incorrect assessment of system response time due to low network performance. If the application will be too slow it will not be useful for the target audience.
