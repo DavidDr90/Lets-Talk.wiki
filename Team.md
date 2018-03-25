@@ -24,9 +24,10 @@ Aphasia patients and their caregivers.
 
 ## Team Values
 
--Rsponsibility
--Discipline
--Teamwork and membership
+- Rsponsibility
+- Discipline
+- Teamwork 
+- Membership
 
 ## Team Communication
 
