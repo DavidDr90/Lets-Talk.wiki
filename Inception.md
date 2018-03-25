@@ -1,8 +1,9 @@
 # Project Inception / Planning Page
 
 ### Process
-We are using Agile method, Scrum.<br/>
-We will work and check our product and ask the customer for each step of development, get his oppinion and change our product as the expections.
+We are using Agile method, Scrum:<br/>
+Seperating the development into iterations, in each iteration we are going to develop one feature, test it and then send it to the client for feedback, using the feedback to synchronize the feature with the client's requirments.
+We will work and check our product and ask the customer for each step of development, get his opinion and change our product as the expections.
 
 ### Initial Feature List
 
@@ -13,7 +14,7 @@ We will work and check our product and ask the customer for each step of develop
 
 ### Initial Planning
 1. Comfortable GUI that easly can be used by everyone.
-2. Usage that solve the misscommunication that Aphasia people have. The user insert input and the output should be shown to the partner that the user is communicating with.
+2. Usage that solve the misscommunication that Aphasia patients have. The user insert input and the output should be shown to the partner that the user is communicating with.
 
 
 ### Risk Management
@@ -57,7 +58,7 @@ We will use the OO coding style like in Java.
 
 ### Testing Strategy
 
-1. Every develop step will be tested in automated unit testing scripts.
+1. Every developed step will be tested in automated unit testing scripts.
 2. The team will write tests before writing the modules and check the modules with those tests.
 
 
