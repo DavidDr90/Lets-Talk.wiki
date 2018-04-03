@@ -1,12 +1,13 @@
 # SRS - Software Requirements Specification
 
-### Prototype & Risk Status 
+<!--
+### Prototype & Risk Status
 
 ###  [[SRS-Review-Summary]]
+-->
+### [SRS External Document](https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/se-proj03-Hadassah-SRS.docx)
 
-## Optional: SRS External Document: 
-[link](./se-proj03-srs-template.docx)
-
+<!--
 ## Introduction
 ### Goal
 ### Scope
@@ -15,13 +16,20 @@
 
 ## Use cases
 ### Actor & Stakeholer Table
+-->
 
-### Main Use-case Diagram
+# Main Use-cases Diagrams:
 
-### UC1
+# Registration
+![Registration](https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/images/Use%20Cases/Registration.jpg)
+# Main Use
+![Main Use](https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/images/Use%20Cases/Main%20Use.jpg)
+# Add New Category
+![Add New Category](https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/images/Use%20Cases/Add%20New%20Category.jpg)
+# Talk With a Stranger
+![Talk With a Stranger](https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/images/Use%20Cases/Talk%20With%20a%20Stranger%20.jpg)
 
-### UC2
-
+<!--
 ## User Stories
 
 ## Other / Non-functioanl Requirements
@@ -32,3 +40,4 @@
 ## User Interface Prototype
 
 ## Requirements Table (optional)
+-->
