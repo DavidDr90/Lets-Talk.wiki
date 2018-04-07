@@ -6,6 +6,7 @@
 ###  [[SRS-Review-Summary]]
 -->
 ### [SRS External Document](https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/SRS/se-proj03-Hadassah-SRS.docx)
+To view the SRS file please download it to you computer.
 
 <!--
 ## Introduction
