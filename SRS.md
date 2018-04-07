@@ -5,7 +5,7 @@
 
 ###  [[SRS-Review-Summary]]
 -->
-### [SRS External Document](https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/se-proj03-Hadassah-SRS.docx)
+### [SRS External Document](https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/SRS/se-proj03-Hadassah-SRS.docx)
 
 <!--
 ## Introduction
@@ -16,7 +16,7 @@
 
 ## Use cases
 ### Actor & Stakeholer Table
--->
+
 
 # Main Use-cases Diagrams:
 
@@ -29,7 +29,7 @@
 # Talk With a Stranger
 ![Talk With a Stranger](https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/images/Use%20Cases/Talk%20With%20a%20Stranger%20.jpg)
 
-<!--
+
 ## User Stories
 
 ## Other / Non-functioanl Requirements
