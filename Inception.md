@@ -29,6 +29,7 @@ We will work and check our product and ask the customer for each step of develop
 | 6 | Communicating with the customer | Medium | The customer is busy and it can cause delay on development, if the product is as expected or not. the answers can be delayed and it will influence the whole project.
 | 7 | Incorrect estimates of response time | Medium  | Incorrect assessment of system response time due to low network performance. If the application will be too slow it will not be useful for the target audience.
 | 8 | Too many errors during testing | Medium | Finding too many bugs during testing can delay the termination of the current iteration in such a way that can delay the termination of the project in time.
+| 9 | Use new technology | High | As a result of the client reiquirements we need to create Text-to-Speech system, for now there is [almagu](https://www.almagu.com/) srevice that maybe we can use us |
 
 <br/>
 
