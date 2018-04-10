@@ -5,6 +5,15 @@
 
 ###  [[SRS-Review-Summary]]
 -->
+The project is a mobile app designed to help people suffering from aphasia to communicate with the world.<br>
+It eases the communication by providing a interface containing a menu of categories,<br> 
+each category contains items that are simple words or sentences accompanied by an illustration,<br> 
+clicking on the item presents it on screen and reads aloud the word/sentence associated with it.
+The whole app is basically a personal communication board, intuitive and easy to use and modify.
+
+The requirements are based on specifications from Speech Therapists at Hadassah Medical Center at Mount Scopus in Jerusalem.<br>
+The detailed SRS document is presented below:
+
 ### [SRS External Document](https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/SRS/se-proj03-Hadassah-SRS.docx)
 To view the SRS file please download it to you computer.
 
