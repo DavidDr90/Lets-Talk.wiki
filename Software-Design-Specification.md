@@ -1,0 +1,75 @@
+# SDS - Software Design Specification
+
+## Introduction Document Goals
+This document will outline in detail the software architecture and design for the Project 'Let's Talk' web and mobile application that developed for the Rehabilitation Department at Hadassah Hospital (Mount Scopus). 
+<br>
+This document will provide several views of the system's design in order to facilitate communication and understanding of the system. It intends to capture and convey the significant architectural and design decisions that have been made for this project.
+<br>
+The diagrams attached to this document will help understand the infrastructure needed for the app and the relations between parts in the app. Along side with the diagrams we added a discussion part that explain the motivation behind the architecture.
+
+### The main objectives:
+* Preparation for clear implementation code.
+* Assistance in division of implementation tasks between the team members.
+* Assistance in analysis of the designs' correctness.
+* Avoid coding cumbersome and code duplication.
+* Planning the system behavior to be organized and efficient.
+
+### Diagrams included in this document:
+#### 1. Deployment Diagram:
+The diagram describes the connection between the hardware components (dll, jar, exe, etc.) and software components.
+#### 2. CRC Cards & Class/Object Diagrams:
+Class diagrams are static diagrams describing the systems' structure by presenting its classes, their features and the relations between the classes. The diagrams' two main purposes: general conceptual modelling of the systematic's of the application, and translating the models into programming code for detailed modelling.
+#### 3. Sequence Diagrams:
+The sequence diagram uses UML to describe the way the system makes a single process. Sequence diagrams intend to describe a single process and explain how the system and its components perform this process in time sequence.
+
+#### In addition, the document consists of:
+* Data Base information - how to save the data and the type of files the system will keep.
+* Non-functional requirements – we will explain how the design meets the requirements.
+* Risk management – we will present a table reviewing the risks that may arise during the project. We will discuss the severity of the risks' impact on the project, the probability that the risk will occur, and describe the steps we will take in lowering the risk and dealing with the risk if it will occur.
+* Product documentation - documentation is scheduled to be delivered with the system and contains user manual.
+
+### Main Product Features & Capabilities
+
+| # | Capability | Description | Risk Level |
+|---|------------|-------------|------------|
+| 1 | Text-to-Speech | To meet the client needs the system should read the input sentences out loud | Critical |
+| 2 | User Interface | present all the user's relevant data in a concise and easy to understand manner. | Critical |
+| 3 | Add new Item (sentence or category) | The user can add new items to the system. In the adding process the user must specify the parent category. | Medium |
+| 4 | Add Image to Item | The user can add new items to any category, and attach image to it. The user can choose to attach the image from the web, the phone gallery or the phone camera.  | Medium |
+| 5 | Google API's | In the app we will us a variety of google's service like log-in and search images online. The connection between our app and Google services should be smooth as possible. The work with Google's API is known for the moment | Medium |
+| 6 | Saving app's Information | We want to give the user the full user experience, that for we want to save the user information on a cloud that can offer access from different platforms (like Google Keep) or at least create backup and save the user's backup online for restoring the app if needed (like WhatsUp). | Low | 
+
+
+
+
+
+
+
+
+
+
+
+
+## Related Documentation
+- [Risk Management](./inception#risk-management)
+- [[user manual]]
+- [[SDS Review Summary]]
+
+## UML Modeling
+(Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
+
+### Deployment Diagrams
+
+### CRC Cards & Class Diagrams
+
+### Behaviour : Sequence and/or State Diagrams
+
+### Persistence
+
+### Non-functional Requirements
+
+#### Security
+
+### Initial Test Plan (optional)
+
+### Wireframes
