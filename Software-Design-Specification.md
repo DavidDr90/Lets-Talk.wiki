@@ -39,21 +39,9 @@ The sequence diagram uses UML to describe the way the system makes a single proc
 | 5 | Google API's | In the app we will us a variety of google's service like log-in and search images online. The connection between our app and Google services should be smooth as possible. The work with Google's API is known for the moment | Medium |
 | 6 | Saving app's Information | We want to give the user the full user experience, that for we want to save the user information on a cloud that can offer access from different platforms (like Google Keep) or at least create backup and save the user's backup online for restoring the app if needed (like WhatsUp). | Low | 
 
-
-
-
-
-
-
-
-
-
-
-
 ## Related Documentation
-- [Risk Management](./inception#risk-management)
-- [[user manual]]
-- [[SDS Review Summary]]
+- [Risk Management](https://github.com/DavidDr90/Lets-Talk/wiki/Inception#risk-management)
+- [[User Manual]]
 
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
@@ -61,6 +49,7 @@ The sequence diagram uses UML to describe the way the system makes a single proc
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
+![Class Diagram](https://github.com/DavidDr90/Lets-Talk/blob/master/images/UML%20Diagrams/Class%20Diagram.jpg)
 
 ### Behaviour : Sequence and/or State Diagrams
 
