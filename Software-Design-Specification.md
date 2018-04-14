@@ -60,8 +60,19 @@ Each state represent a functionality of the application, and the transitions bet
 #### The Sequence Diagram:
 The Sequence diagram represents the situations hierarchy for each function of the application by set of actions between diffrent actors as a function of time. This diagram gives a peek behind the Scene of each action that the user can do, the implications of the action on the database and the connection between the actors that supply the service to the user.
 
-### Persistence
+##### To see all the sequence diagrams please visit the [diagrams folder](https://github.com/DavidDr90/Lets-Talk/tree/master/images/UML%20Diagrams)
 
+### Data Storage and Management
+The system data will be managed by a database that will coordinate and link all customer information.
+In addition, our system will store images and audio files that will be stored on an external storage server.
+For good measure, each user will have a storage folder within the main storage server, which will only have access to this folder, download and upload its files.
+
+#### Diagram of DB relationships:
+![DB Relationships](https://github.com/DavidDr90/Lets-Talk/blob/master/images/DB%20relationships.png)
+
+
+
+<!--
 ### Non-functional Requirements
 
 #### Security
@@ -69,3 +80,5 @@ The Sequence diagram represents the situations hierarchy for each function of th
 ### Initial Test Plan (optional)
 
 ### Wireframes
+
+-->
