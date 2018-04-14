@@ -51,7 +51,14 @@ The sequence diagram uses UML to describe the way the system makes a single proc
 ### CRC Cards & Class Diagrams
 ![Class Diagram](https://github.com/DavidDr90/Lets-Talk/blob/master/images/UML%20Diagrams/Class%20Diagram.jpg)
 
-### Behaviour : Sequence and/or State Diagrams
+### Behaviour : Sequence and State Diagrams
+The State Diagram:
+Each state represent a functionality of the application, and the transitions between states represent the behavior of the systems.The first state is the login to the system- be logged in to the system is a pre-condition for using the system. Then, the main screen displayed to the user. The user can choose which fuctional of the application he want to use, the state chart shows the hierarchy of states for each function.
+
+![state Diagram](https://github.com/DavidDr90/Lets-Talk/blob/master/images/stateChart%20.jpg)
+
+The Sequence Diagram:
+The Sequence diagram represents the situations hierarchy for each function of the application by set of actions between diffrent actors as a function of time. This diagram gives a peek behind the Scene of each action that the user can do, the implications of the action on the database and the connection between the actors that supply the service to the user.
 
 ### Persistence
 
