@@ -47,6 +47,12 @@ The sequence diagram uses UML to describe the way the system makes a single proc
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
 ### Deployment Diagrams
+### The deployment diagram:
+* Each user connects to the website-app server with firebase authentication.
+The firebase is the hosting server and also the database (NoSQL) of the application.
+* Each user has images that relevant to his categories and phases, because of that we need data hosting server. (Image hosting) the user will upload or select relevant image and it will be uploaded to our hosting server.
+* On saving a phase, the application will request audio files from Kolfix speech server. the data will return to the application and will be saved on our Hosting server.
+
 ![Deployment Diagram](https://github.com/DavidDr90/Lets-Talk/blob/master/images/DeploymentDiagram1.jpg)
 
 ### CRC Cards & Class Diagrams
