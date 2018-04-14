@@ -53,7 +53,7 @@ The firebase is the hosting server and also the database (NoSQL) of the applicat
 * Each user has images that relevant to his categories and phases, because of that we need data hosting server. (Image hosting) the user will upload or select relevant image and it will be uploaded to our hosting server.
 * On saving a phase, the application will request audio files from Kolfix speech server. the data will return to the application and will be saved on our Hosting server.
 
-![Deployment Diagram](https://github.com/DavidDr90/Lets-Talk/blob/master/images/DeploymentDiagram1.jpg)
+![Deployment Diagram](https://github.com/DavidDr90/Lets-Talk/blob/master/images/DeploymentDiagram.jpg)
 
 ### CRC Cards & Class Diagrams
 ![Class Diagram](https://github.com/DavidDr90/Lets-Talk/blob/master/images/UML%20Diagrams/Class%20Diagram.jpg)
