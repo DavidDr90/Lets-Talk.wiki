@@ -71,6 +71,8 @@ For good measure, each user will have a storage folder within the main storage s
 ![DB Relationships](https://github.com/DavidDr90/Lets-Talk/blob/master/images/DB%20relationships.png)
 
 
+#### Deployment Diagram:
+
 
 <!--
 ### Non-functional Requirements
