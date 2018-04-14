@@ -47,6 +47,7 @@ The sequence diagram uses UML to describe the way the system makes a single proc
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
 ### Deployment Diagrams
+![Deployment Diagram](https://github.com/DavidDr90/Lets-Talk/blob/master/images/DeploymentDiagram1.jpg)
 
 ### CRC Cards & Class Diagrams
 ![Class Diagram](https://github.com/DavidDr90/Lets-Talk/blob/master/images/UML%20Diagrams/Class%20Diagram.jpg)
@@ -69,11 +70,6 @@ For good measure, each user will have a storage folder within the main storage s
 
 #### Diagram of DB relationships:
 ![DB Relationships](https://github.com/DavidDr90/Lets-Talk/blob/master/images/DB%20relationships.png)
-
-
-#### Deployment Diagram:
-![Deployment Diagram](https://github.com/DavidDr90/Lets-Talk/blob/master/images/DeploymentDiagram1.jpg)
-
 
 <!--
 ### Non-functional Requirements
