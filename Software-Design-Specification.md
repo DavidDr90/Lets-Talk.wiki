@@ -72,6 +72,7 @@ For good measure, each user will have a storage folder within the main storage s
 
 
 #### Deployment Diagram:
+![Deployment Diagram](https://github.com/DavidDr90/Lets-Talk/blob/master/images/DeploymentDiagram1.jpg)
 
 
 <!--
