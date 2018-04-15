@@ -14,7 +14,7 @@ The whole app is basically a personal communication board, intuitive and easy to
 The requirements are based on specifications from Speech Therapists at Hadassah Medical Center at Mount Scopus in Jerusalem.<br>
 The detailed SRS document is presented below:
 
-### [SRS External Document](https://github.com/DavidDr90/Hadasa-Rehabilitation/blob/master/SRS/se-proj03-Hadassah-SRS.docx)
+### [SRS External Document](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/SRS/se-proj03-Hadassah-SRS.docx)
 To view the SRS file please download it to you computer.
 
 <!--
