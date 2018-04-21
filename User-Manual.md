@@ -26,19 +26,40 @@ We can select a category by clicking on it and it will open its item list, <br>
 pressing on an item will present it on screen with its proper image and read aloud its text. 
 Repeated pressing reads again. To return to the last category or home page, please use the "back" button on your device.
 
-## Add category/item screen
+#### Add category/item screen
 Allows the creation of new categories or items (phrases or a word) that must be associated with an existing category.<br>
 Each element must be with a picture illustration, and the text box is used to add the text to the item.<br>
 When the category is selected and the items text and picture are set we can press the apply button to add it to the lists.
 
-## Picture selection screen
+#### Picture selection screen
 Gives the user option to select picture from his phone gallery, search the net for proper picture or use his device camera.
 
-## Make sure that the application reads the item's name correctly
+#### Make sure that the application reads the item's name correctly
 While adding a new item, use the "play" button to make sure that the application reads the item's name correctly. For any mistakes, use the Punctuation keyboard on the screen and play it again. Repeat those actions until the application reads the word correctly.
 
-## Found a bug, what should I do?
+### Found a bug, what should I do?
 Please contant us on our email address: donotreplay@dontgiveadamn.com, give a description of the problem, which set of actions cause the problem, add a screenshot (optional), and we will not fix it or give a fuck. Another option- open an "issue" on the application's Github page.
+
+
+## Additional information for developments:
+### The project's license:
+APACHE LICENSE, VERSION 2.0-Open source license with Use rights for Azrieli – College of Engineering, Jerusalem.
+For the full license document please 
+[click here](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/license.txt).
+
+### Structure of the classes and files
+
+#### How to get the project's code?
+The last version of the code can be found on the GitHub page of the project, under "code" tab. you can download the "main branch" and open it with "Visual Studio Code".
+
+#### How to compile the project's code?
+The application was developed in ionic Framework as development enviroment based on Node and is managed through npm. To compile the application you have to get Node and NPM installed on your machine is through the NodeJS installer. Be sure to install the LTS version of Node. you can use the [Installing Ionic guide.](https://ionicframework.com/docs/intro/installation/)
+Open the cmd in the project code folder, and enter "ionic serve". By default, ionic serve prints the external address on which the app is being served.
+
+#### How to run a test 
+
+#### How to see the bug's list and get an issue to fix one
+
 
 
 
