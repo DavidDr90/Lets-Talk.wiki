@@ -5,7 +5,7 @@
 
 ###  [[SRS-Review-Summary]]
 -->
-The project is a mobile app designed to help people suffering from aphasia to communicate with the world.<br>
+The project is a mobile app designed to help people suffering from [Aphasia](https://en.wikipedia.org/wiki/Aphasia) to communicate with the world.<br>
 It eases the communication by providing a interface containing a menu of categories,<br> 
 each category contains items that are simple words or sentences accompanied by an illustration,<br> 
 clicking on the item presents it on screen and reads aloud the word/sentence associated with it.
