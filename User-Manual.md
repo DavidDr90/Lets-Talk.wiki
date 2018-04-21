@@ -65,9 +65,10 @@ The application was developed in ionic Framework as development enviroment based
 Open the cmd in the project code folder, and enter "ionic serve". By default, ionic serve prints the external address on which the app is being served.
 
 #### How to run a test 
+//to be complited later
 
 #### How to see the bug's list and get an issue to fix one
-
+To see the list of the bugs to handle, please go to the [issues](https://github.com/DavidDr90/Lets-Talk/issues) page on the project's Github. Choose the issue of the bug that you want to fix, and leave a comment that you handle it. For any question leave a message on the issue, and we will answer you. When you done fixing the bug, close the issue.
 
 
 
