@@ -5,8 +5,8 @@
 ## Introduction
 <p>
 This document provides the end user with instructions on how to use and maintain the Lets-Talk app.
-<br>
-The app is designed to be easy to use and intuitive but its always important to provide user guide and manual for the functionality of the program. Pay attention- the application available in Hebrew only. 
+The app is designed to be easy to use and intuitive but its always important to provide user guide and manual for the functionality of the program.
+<br>Pay attention- the application available in Hebrew only. 
 </p>
 The application is a personal communication board for Aphasia patient who has a problem to express themselves in words. every patient can create to himself his own electronic communication board, add useful words and phrases that he use on his daily activities or special ones, sort them into categories and upload a proper picture (from his gallery, by using his device camera, or search in Google photos). 
 
@@ -44,7 +44,7 @@ Please contant us on our email address: donotreplay@dontgiveadamn.com, give a de
 ## Additional information for developments:
 ### The project's license:
 MIT LICENSE-Open source license with Use rights for Azrieli – College of Engineering, Jerusalem.
-For the full license document please 
+<br>For the full license document please 
 [click here](https://github.com/DavidDr90/Lets-Talk/blob/master/LICENSE).
 
 ### Structure of the classes and files
