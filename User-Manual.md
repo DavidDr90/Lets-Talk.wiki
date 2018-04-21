@@ -43,9 +43,9 @@ Please contant us on our email address: donotreplay@dontgiveadamn.com, give a de
 
 ## Additional information for developments:
 ### The project's license:
-APACHE LICENSE, VERSION 2.0-Open source license with Use rights for Azrieli – College of Engineering, Jerusalem.
+MIT LICENSE-Open source license with Use rights for Azrieli – College of Engineering, Jerusalem.
 For the full license document please 
-[click here](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/license.txt).
+[click here](https://github.com/DavidDr90/Lets-Talk/blob/master/LICENSE).
 
 ### Structure of the classes and files
 
