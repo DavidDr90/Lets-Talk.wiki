@@ -48,12 +48,20 @@ MIT LICENSE-Open source license with Use rights for Azrieli – College of Engin
 [click here](https://github.com/DavidDr90/Lets-Talk/blob/master/LICENSE).
 
 ### Structure of the classes and files
+We created a [class diagram](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification#crc-cards--class-diagrams) to describe the classes hierarchy, for each class we created a component.<br> Another diagrams of the structure of the application can be found on the [SDS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification).
+<br><br>
+**Modules that has been used in the application:**
+* Google authentication module (Firebase module)- used to register or sign in אם the application.
+* single Database module- used as a Database for saving the added items and categories by the user himself, and the String Path of the images that he added per item/category to the storage Server. 
+* Speech Module- to be able to read an input text of any item correctly.
+* Camera Module- used for taking a picture of an item that the user wants to add.
+
 
 #### How to get the project's code?
-The last version of the code can be found on the GitHub page of the project, under "code" tab. you can download the "main branch" and open it with "Visual Studio Code".
+The last version of the code can be found on the GitHub page of the project, under "code" tab. You can download the zip folder of the "main branch", extract it, and open it with "Visual Studio Code" to edit the application code.
 
 #### How to compile the project's code?
-The application was developed in ionic Framework as development enviroment based on Node and is managed through npm. To compile the application you have to get Node and NPM installed on your machine is through the NodeJS installer. Be sure to install the LTS version of Node. you can use the [Installing Ionic guide.](https://ionicframework.com/docs/intro/installation/)
+The application was developed in ionic Framework as development enviroment based on Node and is managed through npm. To compile the application you have to get Node and NPM installed on your machine is through the NodeJS installer. Be sure to install the LTS version of Node. You can use the [Installing Ionic guide.](https://ionicframework.com/docs/intro/installation/)
 Open the cmd in the project code folder, and enter "ionic serve". By default, ionic serve prints the external address on which the app is being served.
 
 #### How to run a test 
