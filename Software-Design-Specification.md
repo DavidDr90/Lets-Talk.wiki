@@ -75,9 +75,19 @@ For good measure, each user will have a storage folder within the main storage s
 #### Diagram of DB relationships:
 ![DB Relationships](https://github.com/DavidDr90/Lets-Talk/blob/master/images/DB%20relationships.png)
 
-<!--
-### Non-functional Requirements
 
+### Non-functional Requirements
+* Intuitive user interface, clearly navigatable
+* Editing can be done with exactly 2 clicks from main screen
+* Cloud sync after every user session
+* The app will be ready within 2 sec from starting it
+* Responsive GUI
+* Conviniet UX for users suffering from Aphasia
+* The GUI will be designed in three dominant colors
+* Communication with the TTS server will be establishd under 30sec 
+
+
+<!--
 #### Security
 
 ### Initial Test Plan (optional)
