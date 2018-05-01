@@ -53,15 +53,6 @@ Due to unexpected issues and to the client request, we did not have a meeting in
 ## Testing Method:
 We are testing our program and the server & client request and resposne by log the data to the console. To every function we create we are log to the console that the function has been called and the data which it get and post (if exists)
 
-## Code Review:
-| How wrote the code | How will review the code | Link to some comment on the code |
-|--------------------|--------------------------|------|
-| Dor | Alex | [Link]() |
-| Or | Ofek |[Link]() | 
-| David | Dor | [Link]() |
-| Ofek | Or | [Link]() |
-| Alex | David | [Link]() |
-
 ### Project progress:
 Until now we have finished the beginning of the project. We hope that the project will continue to progress correct rhythm to be ready for the final deadline.
 **Product Status Now**: We have a general skeleton for the main page, and a page for categorys and "about me".
