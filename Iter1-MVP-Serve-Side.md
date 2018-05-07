@@ -48,7 +48,15 @@ The materials of the lecture and the practice greatly helped us in this round es
 
 ## Meeting Summery:
 Due to unexpected issues and to the client request, we did not have a meeting in this iteration. We solved all the problems over the phone and via e-mail.
+#### Summery of the client's feedback mail:
+1. The photos that we need to choose per phrase/category shuld be clean, white background wanted, without copyrights.
 
+2. The default categories& phrases is: [Medical category content](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/TODO/%D7%93%D7%A4%D7%99%D7%9D%20%D7%9E%D7%95%D7%9B%D7%9F2.pdf), general content from [here](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/TODO/%D7%A4%D7%A0%D7%A7%D7%A1%20%D7%90%D7%99%D7%AA%D7%9F%20%D7%A2%D7%91%D7%A8%D7%99%D7%AA.docx) and those [categories](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/TODO/default%20pages.jpg)
+
+3. The application style: background color-ligth blue, text-black or dark blue. each category/phrase on a list should be in another color
+
+4. The form that the user should fill about himself has to include: full name, status, address, birth date, telephone number, names of family members, proffesion and education, year of "ALIA", medical state.
+each detail will records separately.
 
 ## Testing Method:
 We are testing our program and the server & client request and resposne by log the data to the console. To every function we create we are log to the console that the function has been called and the data which it get and post (if exists)
