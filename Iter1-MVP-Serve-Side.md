@@ -58,6 +58,9 @@ Due to unexpected issues and to the client request, we did not have a meeting in
 4. The form that the user should fill about himself has to include: full name, status, address, birth date, telephone number, names of family members, proffesion and education, year of "ALIA", medical state.
 each detail will records separately.
 
+#### Summery of the Team meeting:
+the content of the DB could be found on that [exel file](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/%D7%AA%D7%9B%D7%95%D7%9C%D7%AADB.xlsx).
+
 ## Testing Method:
 We are testing our program and the server & client request and resposne by log the data to the console. To every function we create we are log to the console that the function has been called and the data which it get and post (if exists)
 
