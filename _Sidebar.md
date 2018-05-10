@@ -12,6 +12,6 @@
 * Iterations
   * [Iteration 0 - ZFR - ProtoType](https://github.com/DavidDr90/Lets-Talk/wiki/Iter-0---ZFR)
   * [Iteration 1 - MVP - Server Side](https://github.com/DavidDr90/Lets-Talk/wiki/Iter1-MVP-Serve-Side)
-  * [Iteration 2](https://github.com/DavidDr90/Lets-Talk/wiki/Iter2)
+  * [Iteration 2 - Log-in & UI](https://github.com/DavidDr90/Lets-Talk/wiki/Iter2)
   * Iteration 3
   * Iteration 4
