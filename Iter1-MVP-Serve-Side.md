@@ -77,7 +77,7 @@ Until now we have finished the beginning of the project. We hope that the projec
 #### Before:
 ![before](https://github.com/DavidDr90/Lets-Talk/blob/ofek-branch/images/iter1-board-screenshots/before.jpg)
 #### During:
-![During](https://github.com/DavidDr90/Lets-Talk/blob/ofek-branch/images/iter1-board-screenshots/%E2%80%8F%E2%80%8Fduring.PNG)
+![During](https://github.com/DavidDr90/Lets-Talk/blob/ofek-branch/images/iter1-board-screenshots/%E2%80%8F%E2%80%8Fduring.jpg)
 #### After:
 ![After](https://github.com/DavidDr90/Lets-Talk/blob/ofek-branch/images/iter1-board-screenshots/after.jpg)
 
