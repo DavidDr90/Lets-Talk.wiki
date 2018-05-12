@@ -73,6 +73,13 @@ Until now we have finished the beginning of the project. We hope that the projec
 - Succeed that all team members will be ready with their tasks on time.
 - We just started working with Git, and we still do not know clearly how to work with the various commands it contains, we will have to invest time learning the way of working with Git properly.
 
+### Board during the iteration:
+#### Before:
+[before](https://github.com/DavidDr90/Lets-Talk/blob/ofek-branch/images/iter1-board-screenshots/before.jpg)
+#### During:
+[During](https://github.com/DavidDr90/Lets-Talk/blob/ofek-branch/images/iter1-board-screenshots/%E2%80%8F%E2%80%8Fduring.PNG)
+#### After:
+[After](https://github.com/DavidDr90/Lets-Talk/blob/ofek-branch/images/iter1-board-screenshots/after.jpg)
 
 ## [Next Iteration - Iter2](https://github.com/DavidDr90/Lets-Talk/wiki/Iter2):
 
