@@ -38,21 +38,32 @@ We met with the client and we talked about how we want the page to look like. At
 | Ofek | Or | [Link]() |
 | Alex | David | [Link]() |
 
-<!-- This is the wiki page topics, copied from the iter1-MVP wiki page
 ## Velocity:
+
 #### Strengths in this iteration:
-The division of tasks for each member of the group, and the provision of dead time to the end of the assignment, proved to be more efficient.
+Focus on front end work makes it easier since we are working in a known environment, convenient to debug and view results.
+We learned how to properly distribute work between us and work together in couples on specific tasks.
+
+
 #### Inertia weaknesses:
-Failure to give proper time for some of the tasks that look small but are not.
+Since we had previous iteration we have some unfinished issues (tasks),  they required a new time estimation and some tasks planned this iteration needed to be postponed.
+
 #### Regulatory Compliance:
 Failure to meet the requirements to the end, there was a plan to connect all the pages but we got stuck in the connection, There is a risk of non-compliance, so from now on we will work in a more massive format until we achieve the desired results.
+
 #### Working as a team:
-Until the last round we worked as a team very effectively, each team member contributed his best, when the team was in full coordination and meeting at least twice a week, during this round we stopped working together due to staff unavailability, Until we reached the understanding that the tasks need to be divided in a different way that has been discovered to be more efficient, we will divide the work at the beginning of each iteration into sub-tasks, where each team member must complete the task given to him until a specified date.
+Team work is flowing like a river, after task assignment we stay in touch to monitor each others progress and provide support when needed, because the bigger picture and task ahead of us is making sure each goals issues are solved and we make as much progress as possible each iteration and meed our commitments to the client.
+
 #### Lessons from the lecture or practice:
-The materials of the lecture and the practice greatly helped us in this round especially the practice: Opening FireBase connection and uploading images to FireBase.
+We learned so much, about teamwork, work division time management, interactions with client and negotiations.
+The lectures provide us with the infrastructure to cope with such big projects.
+
 
 ## Meeting Summery:
-Due to unexpected issues and to the client request, we did not have a meeting in this iteration. We solved all the problems over the phone and via e-mail.
+TODO TODO TODO after yom revii
+
+<!--
+
 #### Summery of the client's feedback mail:
 1. The photos that we need to choose per phrase/category shuld be clean, white background wanted, without copyrights.
 2. The default categories& phrases is: [Medical category content](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/TODO/%D7%93%D7%A4%D7%99%D7%9D%20%D7%9E%D7%95%D7%9B%D7%9F2.pdf), general content from [here](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/TODO/%D7%A4%D7%A0%D7%A7%D7%A1%20%D7%90%D7%99%D7%AA%D7%9F%20%D7%A2%D7%91%D7%A8%D7%99%D7%AA.docx) and those [categories](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/TODO/default%20pages.jpg)
