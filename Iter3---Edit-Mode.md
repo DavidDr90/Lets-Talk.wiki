@@ -2,7 +2,7 @@
 
 ## Opening:
 The iteration 3 is about focus on one new feature and make it the best way we can, together with another part of the interface.
-In our product iteration 3 includes enabling an "Editing mode" that can allow the user to edit, delete, add, rearrange, hide or make visible category or phrase. Additionally we will finish the relevant documents and fix all the bugs from the last iteration.
+In our product iteration 3 includes enabling an "Edit mode" that can allow the user to edit, delete, add, rearrange, hide or make visible category or phrase. Additionally we will finish the relevant documents and fix all the bugs from the last iteration.
 
 ## Goals:
 - Enable "Edit Mode" - Edit, Remove, Add, Rearrange, Visible and Hide - Categories and Phrases
