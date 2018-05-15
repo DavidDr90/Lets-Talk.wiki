@@ -2,18 +2,18 @@
 
 ## Opening:
 The iteration 2 is about enter more deeply into the code of the application, together with another part of the interface.
-In our product iteration 2 includes creating a login page with either Google gmail account or other providers.
+In our product iteration 2 includes creating a login page with Google Gmail account.
 Loading the relevant account of login.
 
 ## Goals:
-- Login and logout with FireBase and other providers.
-- Special Pages - Calendar and numbers.
+- Login and logout with Gmail.
+- Special Pages - Calendar and Numbers.
 - "Favorite" algorithm and mechanism. 
 - Finishing designs.
-- Finish last iteration
+- Finishing last iteration.
 
 ## Summary:
-We met with the client and we talked about how we want the page to look like. At the begging we were asked to create a login page, but because the lack of time we did not managed to crate one. In this iteration we will try and create simple sign in method using Google Account or Facebook Account.
+We met with the client and we talked about how we want the page to look like. At the begging we were asked to create a login page, but because the lack of time we did not managed to crate one. In this iteration we will try and create simple sign in method using Google Account (Gmail).
 
 
 ## Iteration roles
@@ -62,6 +62,23 @@ The lectures provide us with the infrastructure to cope with such big projects.
 ## Meeting Summery:
 TODO TODO TODO after yom revii
 
+
+## Testing:
+We will test our code using manual testing. Depending on these tests ,we will change and improve the code.
+For example:
+* Inserting, pulling and changing data on the database.
+* Log in to a user account using the firebase and gmail authentication.
+* Click on some category and phrase to check the pop-up screen
+* Add category and phrase once using the TTS server and once using the voice recorder.
+* Test the UI, pages, component and providers to meet the requirements.
+
+## [Next Iteration - Iter3 - Editing Mode ](https://github.com/DavidDr90/Lets-Talk/wiki/Iter3):
+* Enable "Editing Mode" - Edit, Remove, Add, Rearrange, Visible and Hide - Categories and Phrases
+* Finish the relevant documents.
+* Volume and storage testing at Firebase.
+* Completion of information in the forms we created at the beginning of the project.
+* Improve the design.
+
 <!--
 
 #### Summery of the client's feedback mail:
@@ -72,8 +89,7 @@ TODO TODO TODO after yom revii
 each detail will records separately.
 #### Summery of the Team meeting:
 the content of the DB could be found on that [exel file](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/%D7%AA%D7%9B%D7%95%D7%9C%D7%AADB.xlsx).
-## Testing Method:
-We are testing our program and the server & client request and resposne by log the data to the console. To every function we create we are log to the console that the function has been called and the data which it get and post (if exists)
+
 ### Project progress:
 Until now we have finished the beginning of the project. We hope that the project will continue to progress correct rhythm to be ready for the final deadline.
 **Product Status Now**: We have a general skeleton for the main page, and a page for categorys and "about me".
@@ -82,12 +98,5 @@ Until now we have finished the beginning of the project. We hope that the projec
 - Succeed that all team members will be ready with their tasks on time.
 - We just started working with Git, and we still do not know clearly how to work with the various commands it contains, we will have to invest time learning the way of working with Git properly.
 
-## [Next Iteration - Iter2](https://github.com/DavidDr90/Lets-Talk/wiki/Iter2):
-- Login and logout with FireBase and other providers.
-- Special Pages - Calendar and numbers.
-- Favorite algorithem and mechanisem. 
-- uploading all the database to the Firebase - and connect is to the project.
-- Finishing designs.
-- Material design - adding to the project.
 
 -->
