@@ -1,11 +1,11 @@
-# Editing Mode
+# Edit Mode
 
 ## Opening:
 The iteration 3 is about focus on one new feature and make it the best way we can, together with another part of the interface.
 In our product iteration 3 includes enabling an "Editing mode" that can allow the user to edit, delete, add, rearrange, hide or make visible category or phrase. Additionally we will finish the relevant documents and fix all the bugs from the last iteration.
 
 ## Goals:
-- Enable "Editing Mode" - Edit, Remove, Add, Rearrange, Visible and Hide - Categories and Phrases
+- Enable "Edit Mode" - Edit, Remove, Add, Rearrange, Visible and Hide - Categories and Phrases
 - Finish the relevant documents.
 - Volume and storage testing at Firebase.
 - Completion of information in the forms we created at the beginning of the project.
