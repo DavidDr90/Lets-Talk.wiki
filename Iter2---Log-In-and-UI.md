@@ -60,7 +60,9 @@ The lectures provide us with the infrastructure to cope with such big projects.
 
 
 ## Meeting Summery:
-TODO TODO TODO after yom revii
+During the meeting with the client a prototype was presented, we discussed the backend work that was done 
+and how we chose to implement various features requested by clent including multy user personal experience and navigation.
+The client expressed satisfaction with current solutions and next mmeting we will discuss UI and UX features of the app, bringing it to speed with Gods help.
 
 
 ## Testing:
