@@ -1,4 +1,4 @@
-# Edit Mode
+# Edit Mode & Error Handling
 
 ## Opening:
 The iteration 3 is about focus on one new feature and make it the best way we can, together with another part of the interface.
@@ -6,6 +6,7 @@ In our product iteration 3 includes enabling an "Edit mode" that can allow the u
 
 ## Goals:
 - Enable "Edit Mode" - Edit, Remove, Add, Rearrange, Visible and Hide - Categories and Phrases
+- Error Handling
 - Finish the relevant documents.
 - Volume and storage testing at Firebase.
 - Completion of information in the forms we created at the beginning of the project.
