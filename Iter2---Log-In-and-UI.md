@@ -36,7 +36,7 @@ We met with the client and we talked about how we want the page to look like. At
 | Or | Ofek |[Link]() | 
 | David | Dor | [Link]() |
 | Ofek | Or | [Link]() |
-| Alex | David | [Link]() |
+| Alex | David | [Link](https://github.com/DavidDr90/Lets-Talk/commit/9cd25cedafcd90935f8174e06e06f2c1a2ebe423) |
 
 ## Velocity:
 
