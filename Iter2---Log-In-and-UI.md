@@ -74,7 +74,7 @@ For example:
 * Add category and phrase once using the TTS server and once using the voice recorder.
 * Test the UI, pages, component and providers to meet the requirements.
 
-## [Next Iteration - Iter3 - Editing Mode ](https://github.com/DavidDr90/Lets-Talk/wiki/Iter3):
+## [Next Iteration - Editing Mode and Error Handle ](https://github.com/DavidDr90/Lets-Talk/wiki/Iter3):
 * Enable "Editing Mode" - Edit, Remove, Add, Rearrange, Visible and Hide - Categories and Phrases
 * Finish the relevant documents.
 * Volume and storage testing at Firebase.
