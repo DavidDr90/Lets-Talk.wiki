@@ -82,16 +82,6 @@ For example:
 * Improve the design.
 
 <!--
-
-#### Summery of the client's feedback mail:
-1. The photos that we need to choose per phrase/category shuld be clean, white background wanted, without copyrights.
-2. The default categories& phrases is: [Medical category content](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/TODO/%D7%93%D7%A4%D7%99%D7%9D%20%D7%9E%D7%95%D7%9B%D7%9F2.pdf), general content from [here](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/TODO/%D7%A4%D7%A0%D7%A7%D7%A1%20%D7%90%D7%99%D7%AA%D7%9F%20%D7%A2%D7%91%D7%A8%D7%99%D7%AA.docx) and those [categories](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/TODO/default%20pages.jpg)
-3. The application style: background color-ligth blue, text-black or dark blue. each category/phrase on a list should be in another color
-4. The form that the user should fill about himself has to include: full name, status, address, birth date, telephone number, names of family members, proffesion and education, year of "ALIA", medical state.
-each detail will records separately.
-#### Summery of the Team meeting:
-the content of the DB could be found on that [exel file](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/%D7%AA%D7%9B%D7%95%D7%9C%D7%AADB.xlsx).
-
 ### Project progress:
 Until now we have finished the beginning of the project. We hope that the project will continue to progress correct rhythm to be ready for the final deadline.
 **Product Status Now**: We have a general skeleton for the main page, and a page for categorys and "about me".
