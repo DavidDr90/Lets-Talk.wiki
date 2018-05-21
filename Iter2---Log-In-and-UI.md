@@ -32,7 +32,7 @@ We met with the client and we talked about how we want the page to look like. At
 ## Code Review:
 | How wrote the code | How will review the code | Link to some comment on the code |
 |--------------------|--------------------------|------|
-| Dor | Alex | [Link]() |
+| Dor | Alex | [Link](https://github.com/DavidDr90/Lets-Talk/commit/914128b608a76bf8934d644b748bae1f94fb0b21?diff=unified) |
 | Or | Ofek |[Link]() | 
 | David | Dor | [Link]() |
 | Ofek | Or | [Link]() |
