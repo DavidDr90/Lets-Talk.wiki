@@ -38,7 +38,7 @@ We met with the client and we talked about how we want the page to look like. At
 | Ofek | Or | [Link]() |
 | Alex | David | [Link](https://github.com/DavidDr90/Lets-Talk/commit/9cd25cedafcd90935f8174e06e06f2c1a2ebe423) |
 
-## Velocity:
+## Retrospective:
 
 #### Strengths in this iteration:
 Focus on front end work makes it easier since we are working in a known environment, convenient to debug and view results.
