@@ -31,7 +31,7 @@ We met with the client and we show him the product in the current time.
 - Use cases of each feature are listed in our [SRS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/SRS).
 - Class diagram and CRC cards of our data base can be found in our [SDS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification).
 
-## Velocity:
+## Retrospective:
 #### Strengths in this iteration:
 Focus on front end work makes it easier since we are working in a known environment, convenient to debug and view results.
 We learned how to properly distribute work between us and work together in couples on specific tasks.
