@@ -28,7 +28,7 @@ Details on our MVP tasks are in the [Product Backlog](https://github.com/DavidDr
 - Class diagram and CRC cards of our data base can be found in our [SDS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification).
 
 
-## Velocity:
+## Retrospective:
 
 #### Strengths in this iteration:
 The division of tasks for each member of the group, and the provision of dead time to the end of the assignment, proved to be more efficient.
