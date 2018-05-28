@@ -11,26 +11,23 @@ In our product iteration 3 includes enabling an "Edit mode" that can allow the u
 - Volume and storage testing at Firebase.
 - Completion of information in the forms we created at the beginning of the project.
 - Improve the design.
-
-## Summary:
-We met with the client and we show him the product in the current time.
-**add some client commend about the product**
  
-
-<!--
 ## Iteration roles
 | Role | Assign To | Issue Link |
 |------|-----------|------------|
-| Connect the World | David | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/35) |
-| Phrase Pop-up | Alex | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/34) |
-| Server Side, DB & Log-In | Dor | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/33) |
-| Server Side, DB & Log-In | Or | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/33) |
-| Favorites | Ofek | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/32) |
+| Upgrade Add Page and Wiki Page | David | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/53) |
+| Edit Mode and App Gate  | Alex | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/50) |
+| Sub Categories and Fix the DB | Dor | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/51) |
+| Google Auth and Special Categories | Or | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/49) |
+| Design and Order the Defaults | Ofek | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/52) |
 
 ## Related documentations
 - Use cases of each feature are listed in our [SRS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/SRS).
 - Class diagram and CRC cards of our data base can be found in our [SDS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification).
 
+
+
+#TODO: this his old Retrospective, need to UPDATE ! ! ! !
 ## Retrospective:
 #### Strengths in this iteration:
 Focus on front end work makes it easier since we are working in a known environment, convenient to debug and view results.
@@ -47,8 +44,9 @@ We learned so much, about teamwork, work division time management, interactions 
 The lectures provide us with the infrastructure to cope with such big projects.
 
 ## Meeting Summery:
-TODO TODO TODO after yom revii
+TODO TODO TODO DOR ! ! ! ! ! ! !
 
+<!--
 ## Testing:
 We will test our code using manual testing. Depending on these tests ,we will change and improve the code.
 For example:
