@@ -14,4 +14,4 @@
   * [Iteration 1 - MVP - Server Side](https://github.com/DavidDr90/Lets-Talk/wiki/Iter1-MVP-Serve-Side)
   * [Iteration 2 - Log-in & UI](https://github.com/DavidDr90/Lets-Talk/wiki/Iter2---Log-In-and-UI)
   * [Iteration 3 - Edit Mode & Error Handling](https://github.com/DavidDr90/Lets-Talk/wiki/Iter3---Edit-Mode)
-  * Iteration 4
+  * [Iteration 4 - Deliver the App](https://github.com/DavidDr90/Lets-Talk/wiki/Iter4---Deliver-the-App)
