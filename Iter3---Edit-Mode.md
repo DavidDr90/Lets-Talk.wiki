@@ -46,33 +46,23 @@ The lectures provide us with the infrastructure to cope with such big projects.
 ## Meeting Summery:
 TODO TODO TODO DOR ! ! ! ! ! ! !
 
-<!--
+
 ## Testing:
-We will test our code using manual testing. Depending on these tests ,we will change and improve the code.
+We will test our code using manual testing. Depending on these tests, we will change and improve the code.
 For example:
-* Inserting, pulling and changing data on the database.
-* Log in to a user account using the firebase and gmail authentication.
-* Click on some category and phrase to check the pop-up screen
-* Add category and phrase once using the TTS server and once using the voice recorder.
-* Test the UI, pages, component and providers to meet the requirements.
+* Try to sign in to the app in android device.
+* Try to sign in to the app in iOS device.
+* Go to the google maps app using our app.
+* Change the order in check if the UI changed.
+* Add category and check the order.
+* Check the new design on a different android devices.
+* Try to remove a phrase or category.
+* Try to rearenge the phrases order in some category.
+* Test the gate way logic.
 
-## [Next Iteration - Iter3 - Editing Mode ](https://github.com/DavidDr90/Lets-Talk/wiki/Iter3):
-
-
-#### Summery of the client's feedback mail:
-1. The photos that we need to choose per phrase/category shuld be clean, white background wanted, without copyrights.
-2. The default categories& phrases is: [Medical category content](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/TODO/%D7%93%D7%A4%D7%99%D7%9D%20%D7%9E%D7%95%D7%9B%D7%9F2.pdf), general content from [here](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/TODO/%D7%A4%D7%A0%D7%A7%D7%A1%20%D7%90%D7%99%D7%AA%D7%9F%20%D7%A2%D7%91%D7%A8%D7%99%D7%AA.docx) and those [categories](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/TODO/default%20pages.jpg)
-3. The application style: background color-ligth blue, text-black or dark blue. each category/phrase on a list should be in another color
-4. The form that the user should fill about himself has to include: full name, status, address, birth date, telephone number, names of family members, proffesion and education, year of "ALIA", medical state.
-each detail will records separately.
-#### Summery of the Team meeting:
-the content of the DB could be found on that [exel file](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/%D7%AA%D7%9B%D7%95%D7%9C%D7%AADB.xlsx).
-### Project progress:
-Until now we have finished the beginning of the project. We hope that the project will continue to progress correct rhythm to be ready for the final deadline.
-**Product Status Now**: We have a general skeleton for the main page, and a page for categorys and "about me".
-### Future improvements:
-- Succeed shared all team members in the project and divide the work properly between them.
-- Succeed that all team members will be ready with their tasks on time.
-- We just started working with Git, and we still do not know clearly how to work with the various commands it contains, we will have to invest time learning the way of working with Git properly.
-
--->
+## [Next Iteration - Iter4 - Deliver the App ](https://github.com/DavidDr90/Lets-Talk/wiki/Iter4):
+* Finish all the issues.
+* Fix all the bugs.
+* Finish designing the app.
+* Deploy the app to a privet google play account.
+* Send the app to the client.
