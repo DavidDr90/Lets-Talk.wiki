@@ -26,22 +26,26 @@ In our product iteration 3 includes enabling an "Edit mode" that can allow the u
 - Class diagram and CRC cards of our data base can be found in our [SDS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification).
 
 
-
-#TODO: this his old Retrospective, need to UPDATE ! ! ! !
 ## Retrospective:
+
 #### Strengths in this iteration:
-Focus on front end work makes it easier since we are working in a known environment, convenient to debug and view results.
-We learned how to properly distribute work between us and work together in couples on specific tasks.
+The meeting with the client was good. He liked the app's development so far and there were not many comments.
+Our tests came out good.
 
 #### Inertia weaknesses:
-Since we had previous iteration we have some unfinished issues (tasks),  they required a new time estimation and some tasks planned this iteration needed to be postponed.
+Time estimation needs additional calculation. More detailed planning is needed to improve progress. That is, an accurate definition of the tasks, will facilitate understanding.
+The structure that the user enter into his account in the app -is complete, but the connection to his account  database of firsbase don't work yet.
+
 #### Regulatory Compliance:
-Failure to meet the requirements to the end, there was a plan to connect all the pages but we got stuck in the connection, There is a risk of non-compliance, so from now on we will work in a more massive format until we achieve the desired results.
+we improved the regulatory, but routing categories pages is not working yet
+
 #### Working as a team:
-Team work is flowing like a river, after task assignment we stay in touch to monitor each others progress and provide support when needed, because the bigger picture and task ahead of us is making sure each goals issues are solved and we make as much progress as possible each iteration and meed our commitments to the client.
-#### Lessons from the lecture or practice:
-We learned so much, about teamwork, work division time management, interactions with client and negotiations.
-The lectures provide us with the infrastructure to cope with such big projects.
+Task division was good, but the progress have been a little slowly on old tasks. We'll improve the pace in the last round.
+
+#### Product Status Now:
+We managed to read and write from the Fairbase.
+The design has improved.
+The customer is satisfied
 
 ## Meeting Summery:
 
