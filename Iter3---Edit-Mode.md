@@ -90,7 +90,7 @@ For example:
 * Try to rearenge the phrases order in some category.
 * Test the gate way logic.
 
-## [Next Iteration - Deliver the App ](https://github.com/DavidDr90/Lets-Talk/wiki/Iter4):
+## [Next Iteration - Deliver the App ](https://github.com/DavidDr90/Lets-Talk/wiki/Iter4---Deliver-the-App):
 * Finish all the issues.
 * Fix all the bugs.
 * Finish designing the app.
