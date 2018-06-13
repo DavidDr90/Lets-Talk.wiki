@@ -24,14 +24,13 @@ After this iteration we will deliver the app to the client to test on a real use
 | Finish Order issue and Last Wiki Page | Dor | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/51) |
 | Fix App Builder and Storage, Last Wiki Page | Or | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/49) |
 | Add Loading to Favorite and App Builder | Ofek | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/52) |
-<!--
+
 ## Related documentations
 - Use cases of each feature are listed in our [SRS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/SRS).
 - Class diagram and CRC cards of our data base can be found in our [SDS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification).
 
 
 
-#TODO: this his old Retrospective, need to UPDATE ! ! ! !
 ## Retrospective:
 #### Strengths in this iteration:
 Focus on front end work makes it easier since we are working in a known environment, convenient to debug and view results.
@@ -47,6 +46,7 @@ Team work is flowing like a river, after task assignment we stay in touch to mon
 We learned so much, about teamwork, work division time management, interactions with client and negotiations.
 The lectures provide us with the infrastructure to cope with such big projects.
 
+<!--
 ## Meeting Summery:
 TODO TODO TODO DOR ! ! ! ! ! ! !
 
