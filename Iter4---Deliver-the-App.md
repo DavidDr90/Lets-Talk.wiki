@@ -12,18 +12,19 @@ After this iteration we will deliver the app to the client to test on a real use
 - Send the app to the client.
 - Replace the Ionic Error Handling.
 - Finish the relevant documents.
+- Clear and remove unnecessary & unused code lines. 
 
  
-<!--
+
 ## Iteration roles
 | Role | Assign To | Issue Link |
 |------|-----------|------------|
-| Upgrade Add Page and Wiki Page | David | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/53) |
-| Edit Mode and App Gate  | Alex | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/50) |
-| Sub Categories and Fix the DB | Dor | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/51) |
-| Google Auth and Special Categories | Or | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/49) |
-| Design and Order the Defaults | Ofek | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/52) |
-
+| Splash Screen and Loading Windows | David | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/53) |
+| Edit Mode, App Gate and Image Search  | Alex | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/50) |
+| Finish Order issue and Last Wiki Page | Dor | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/51) |
+| Fix App Builder and Storage, Last Wiki Page | Or | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/49) |
+| Add Loading to Favorite and App Builder | Ofek | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/52) |
+<!--
 ## Related documentations
 - Use cases of each feature are listed in our [SRS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/SRS).
 - Class diagram and CRC cards of our data base can be found in our [SDS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification).
