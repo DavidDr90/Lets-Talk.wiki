@@ -19,11 +19,11 @@ After this iteration we will deliver the app to the client to test on a real use
 ## Iteration roles
 | Role | Assign To | Issue Link |
 |------|-----------|------------|
-| Splash Screen and Loading Windows | David | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/53) |
-| Edit Mode, App Gate and Image Search  | Alex | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/50) |
-| Finish Order issue and Last Wiki Page | Dor | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/51) |
-| Fix App Builder and Storage, Last Wiki Page | Or | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/49) |
-| Add Loading to Favorite and App Builder | Ofek | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/52) |
+| Splash Screen and Loading Windows | David | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/69) |
+| Edit Mode, App Gate and Image Search  | Alex | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/68) |
+| Finish Order issue and Last Wiki Page | Dor | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/66) |
+| Fix App Builder and Storage, Last Wiki Page | Or | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/66) |
+| Add Loading to Favorite and App Builder | Ofek | [Issue](https://github.com/DavidDr90/Lets-Talk/issues/67) |
 
 ## Related documentations
 - Use cases of each feature are listed in our [SRS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/SRS).
