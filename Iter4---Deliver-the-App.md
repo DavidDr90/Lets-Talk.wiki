@@ -29,15 +29,14 @@ After this iteration we will deliver the app to the client to test on a real use
 - Use cases of each feature are listed in our [SRS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/SRS).
 - Class diagram and CRC cards of our data base can be found in our [SDS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification).
 
-
-
 ## Retrospective:
 #### Strengths in this iteration:
-Focus on front end work makes it easier since we are working in a known environment, convenient to debug and view results.
-We learned how to properly distribute work between us and work together in couples on specific tasks.
+Focus on testing, finishing and a lot of synchronize work with the costumer, mainly about the final design.
+Adding "real" data to DB and storage, before giving the product away.
 
 #### Inertia weaknesses:
 Since we had previous iteration we have some unfinished issues (tasks),  they required a new time estimation and some tasks planned this iteration needed to be postponed.
+
 #### Regulatory Compliance:
 Failure to meet the requirements to the end, there was a plan to connect all the pages but we got stuck in the connection, There is a risk of non-compliance, so from now on we will work in a more massive format until we achieve the desired results.
 #### Working as a team:
@@ -46,28 +45,39 @@ Team work is flowing like a river, after task assignment we stay in touch to mon
 We learned so much, about teamwork, work division time management, interactions with client and negotiations.
 The lectures provide us with the infrastructure to cope with such big projects.
 
-<!--
 ## Meeting Summery:
-TODO TODO TODO DOR ! ! ! ! ! ! !
+סיכום פגישה: הצבת יעדים אחרונים וסגירת פערים
+תאריך: 10/06/18 נושאים שעלו לדיון במהלך השיחה
+
+משימות ותחומי אחריות נוספים:
+לאחר קבלת סדר הביטויים הרצוי מהלקוח וקבלת התמונות הסופיות:
+Updating App-Builder Page. 
+תיקון ושיפור:
+App gate, authentication issues and user's basics information.
+עיצוב עיצוב עיצוב, עיצוב המסכים, לפי מידות וצבעי הלקוח.
+צמצום פערים - הוספת:
+Google image search.
+הרצת האפליקציה על מגוון מכשירי אנדרואיד ואייפון, איתור ותיקון באגים.
+קביעת שיחת סיכום – 17.06.18 ,בשעה 16:30.
 
 
 ## Testing:
 We will test our code using manual testing. Depending on these tests, we will change and improve the code.
 For example:
-* Try to sign in to the app in android device.
-* Try to sign in to the app in iOS device.
+* Sign in to the app in android device - looking for bugs and errors.
+* Sign in to the app in iOS device - looking for bugs and errors.
 * Go to the google maps app using our app.
 * Change the order in check if the UI changed.
 * Add category and check the order.
 * Check the new design on a different android devices.
-* Try to remove a phrase or category.
-* Try to rearenge the phrases order in some category.
 * Test the gate way logic.
+* Fix password restore issue.
 
-## [Next Iteration - Iter4 - Deliver the App ](https://github.com/DavidDr90/Lets-Talk/wiki/Iter4):
-* Finish all the issues.
-* Fix all the bugs.
-* Finish designing the app.
-* Deploy the app to a privet google play account.
-* Send the app to the client.
--->
+## Project Summery and Conclusions
+### Final Presentation - the final system.
+### Product Documentation
+### Team Spirit and Values
+### Development Process
+### How is the system delivered to the customer
+### Main lessons from the project
+### Reflecting on the project and the entire course
