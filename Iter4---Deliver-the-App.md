@@ -71,7 +71,7 @@ For example:
 * Add category and check the order.
 * Check the new design on a different android devices.
 * Test the gate way logic.
-* Fix password restore issue.
+* Test password restore issue.
 
 ## Project Summery and Conclusions
 ### Final Presentation - the final system.
