@@ -46,6 +46,8 @@ We learned so much, about teamwork, work division time management, interactions 
 The lectures provide us with the infrastructure to cope with such big projects.
 
 ## Meeting Summery:
+<div dir="rtl">
+
 סיכום פגישה: הצבת יעדים אחרונים וסגירת פערים
 תאריך: 10/06/18 נושאים שעלו לדיון במהלך השיחה
 
@@ -59,7 +61,7 @@ App gate, authentication issues and user's basics information.
 Google image search.
 הרצת האפליקציה על מגוון מכשירי אנדרואיד ואייפון, איתור ותיקון באגים.
 קביעת שיחת סיכום – 17.06.18 ,בשעה 16:30.
-
+</div>
 
 ## Testing:
 We will test our code using manual testing. Depending on these tests, we will change and improve the code.
