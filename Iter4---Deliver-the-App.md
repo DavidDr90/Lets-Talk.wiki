@@ -81,5 +81,9 @@ For example:
 ### Team Spirit and Values
 ### Development Process
 ### How is the system delivered to the customer
+The customer recieved an APK file for download the application to an Android phone, and a User Manual for with instruction to how installing the application and how to use the application and her functionallity in hebrew with screenshots of the different screens and functions of the application.
+link for the user guide.
+link for the APK file.
+For download the application to IOS phones, the client need to upload the application to the app store of apple.
 ### Main lessons from the project
 ### Reflecting on the project and the entire course
