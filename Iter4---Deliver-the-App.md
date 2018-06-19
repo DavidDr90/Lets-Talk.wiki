@@ -88,6 +88,38 @@ For example:
 * Values - The values of the team were clear, help everytime that a teammate needs help and get the same help when you need it. We are working on the same product, every teammate success is success for our group.
 
 ### Development Process
+_**screenshots od the main screens of the application:**_
+
+* sign in/up to the application
+
+![sign up/in screen](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/appScreenShots/%E2%80%8F%E2%80%8Fsign.PNG)
+
+* home page
+![homePage screen](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/appScreenShots/homePage.png)<br/>
+* content of category
+![content of category screen](https://github.com/DavidDr90/LetsTalk/blob/master/Wiki%20Stuff/appScreenShots/categoryContent.png)
+* add phrase page
+![add phrase screen](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/appScreenShots/uploadPhrase.png)
+* add category page
+![add category page](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/appScreenShots/upload.png)
+<br/>
+_** How to install the application? **_
+<br/>
+Android devices: open your device setting->security->allow installation from unknown sources. then download the APK file of the application, and open it.
+<br/>IOS devices: the application will be available soon on the "app store". <br><br>
+
+_**resistance to failures:**_
+* incorrect input of name of phrase/category- the system will allow the use to write only a Hebrew name for category/phrase.
+* mark more than 5 categories or 10 phrases as favorite- the system will display a toast in case of exceeded.
+* In case that the phrase couldn't open, a toast message will display to the user.
+* when the user sign up to the application, he must verify his email address. until then, he won't be able to sign in to the application, and a proper toast message will display on the screen.
+* In case of wrong photo URL, or wrong audio URL, a proper toast message will display on the screen.
+* In case of no internet connection, a proper toast message will display on the screen when the user try to use operations that need an internet connection.
+* in case of wrong email/password, a proper toast message will display on the screen
+<br/><br/>
+_**security:**_
+the authentication service provided by FIREBASE, that have a high quality of security. also the database and the storage server supply by FIREBASE which provide a security service.
+
 
 #### Iterations - During the product developments the team developed the product on iterations
 We decide in which iteration what should we do, how we do that, with which technology, plan it together and then dicide what will be in the iterations and who will do which part.
