@@ -89,14 +89,12 @@ link for the [user guide](https://github.com/DavidDr90/Lets-Talk/blob/master/Wik
 <br/>
 For download the application to IOS phones, the client need to upload the application to the app store of apple.
 ### Main lessons from the project
-
-
-
-### Reflecting on the project and the entire course
-#### Three Lessons:
 * The most important thing in the project is the division of labor. Planning the whole development process before start working is critical and affecting on many (if not all) of the project's components.
 * We learned that it has to be one member of the team, which will manage the project along all the way and be responsible of deciding which part of the work every one of the team members will get, consulting the other member of the team in the weekly meetings.
 * Along the developing processes, we dealt with the problem of lack of planning, and therefore, we had to make a lot of unexpected changes on the way.
+
+
+### Reflecting on the project and the entire course
 
 #### The Good:
 * We found github as a very convenient tool to run a project on, from the beginning to the final product. The git and github platform is very powerful and helpful tool, its caused to work to be easier. at the beginning of the course we did not know how to use it, and because of it, it caused us a lot of problems, we weren't in synchronized with each other, we did double work and when we learn how to use gituhb all this problem disappear and we have gotten more synchronized each other, its help us a lot during the project. **Therefor in our opinion because of the importance of this platform the course should focus on how to use it right in the beginning of the semester.**
@@ -108,9 +106,11 @@ For download the application to IOS phones, the client need to upload the applic
 * During the project we were exposed to several new technologies include: angular 2, ionic framework and cordova platform. Since no team member had experience with these technologies, we had to put aside some time dedicated to understand the manner of using them and how to tie them together, and bring the project to its final completed state. **We think that the course materials and course stuff should give more information about the technologies that the student is using, we felt that we learn more on how to write the project from YouTube videos then the course stuff. Has the technologies are improve so the course materials should be.**
 * Working with the client during the project we had suffered from misunderstanding and miscommunication with the client and the client requirements. It crucial to make sure that the client is know the scale of the project and that his requirements can be accomplish in the project time.
 
-**In the course lessons we repeat on old courses material like UML and project management that we already learn in several courses in the past, additionally the course team neglected some very important issues like how to write efficient code in Angular 2 or ionic, or how to develop the project in the right way.  Therefor in our opinion the course should mainly focus on how to write the project right then how to mange it** 
+#### The Ugly (Conclusions):
+* **In the course lessons we repeat on old courses material like UML and project management that we already learn in several courses in the past, additionally the course team neglected some very important issues like how to write efficient code in Angular 2 or ionic, or how to develop the project in the right way.  Therefor in our opinion the course should mainly focus on how to write the project right then how to mange it** 
 
-**פגישה עם הלקוח לפני הסמסוטר
+* Major part of the course is to work with a real client, for now the students first meat with the client representative during the first week of the semester and then it takes another week or so until the clients assign to each team of students and only then the team can make an appointment with their client to talk about the project and what the client need and want. In that time in the course the team need to write several pages in the wiki, and in the real world the team didn't yet meet with the client as a result of that the first several pages is never really related to the project or the client request.  <br/> 
+**In our opinion the students should meet with the client as soon as possible, even in the last few weeks of the  previous semester, and after the students choose there project they can meet with the client before the semester start and the planing assignments and process will be real and can benefit the project in the end.**
 
 ### Worked Well:
 Team work. we always stayed in touch, helped each other, connected by mails, whatsapp and meeting in college. We always made sure that all the tasks are about to be finished at time and helped each other if we saw that it didn't.
@@ -121,26 +121,10 @@ At the beginning the communication with the client was a little slow. It took ti
 ### What Next?
 As part of the client request our project is only the beginning of this app, the client will get all the necessary information we have in the open source code in github and the firebase storage and data base and could continue developing the app in the future.
 
+### Course Summary:
+The course has given us knowledge and instruments in planning, designing and executing a project of this magnitude from its inception to a working production state. In the course we exposed to a various new technologies that was unfamiliar for us, we learn how to work as a team on a source control (git and github) environment in an appropriate way. We also learn how to work with a real client and how to match his request with the team ability and with the right technology tools for accomplish the project in time and with all the demands.
 
-One of the biggest challenges was dealing correctly with the pressure of time, the project was large and complex and needed planning time and setting priorities in order to get to the important stuff in the period of time that was given for them. Another challenge was learning new tools and new technologies.We have been working with unfamiliar tools and we have gained much knowledge in them.
-
-
- 
-What will we do in the next project
-A team leader has been established from the start, who will divide the tasks between the team members and will be the main contact with the client, which will make more order in the project and everyone will know exactly what he should to do.
-make an orderly meeting with the client in which we will adjust expectations about how the product should look and what it should contain.
-Course Summary
-The course has given us knowledge and instruments in planning, designing and executing a project of this magnitude from its inception to a working production state.
-The course has exposed us to a various new technologies that was unfamiliar for us.
-The course has taught us to work with source control (git and GitHub) in an appropriate way.
-The course has given us the experience of working as a team.
-Tools help
-Lectures, exercises and labs - assisted learning topics relevant to the project.
-GitHub - project management revolved around working with the GitHub.
-wiki page- it has details of all the project stages, with relevant documents, code snippets and link to.
-Giiter- GitHub chat - online availability of lecturers and members of the project.
-Guest lecturer
-During the project, the guest lecturer has given us technical and practical advice, that assisted us in understanding and executing our ideas with the different technologies. At the end of each iteration the guest lecturer has given us knowledge that assisted us in the next iteration.
-Future plans for the product
-We currently have no plans to continue the project, as it's in his final state.
+### Future plans for the product
+**We do not have any plans to continue the project in the future.** <br/>
+The client will continue developing the app in the future with another team.
 
