@@ -76,7 +76,6 @@ For example:
 * Test password restore issue.
 
 # Project Summery and Conclusions
-### Final Presentation - the final system.
 ### Product Documentation
 ### Team Spirit and Values
 ### Development Process
