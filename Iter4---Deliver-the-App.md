@@ -104,9 +104,8 @@ For download the application to IOS phones, the client need to upload the applic
 
 #### The Bad:
 * Since no team member has work in a group before and we did not have the experience at working in a project of this magnitude, at the beginning of the project, it was challenging to coordinate and cooperate. As the project progressed, the team work has improved, we learned to recognize each member weaknesses and strengths and assign the tasks accordingly.
-* During the project we were exposed to several new technologies include: angular 2, ionic framework and cordova platform. Since no team member had experience with these technologies, we had to put aside some time dedicated to understand the manner of using them and how to tie them together, and bring the project to its final completed state. 
-<br/>
-**We think that the course materials and course stuff should give more information about the technologies that the student is using, we felt that we learn more on how to write the project from YouTube videos then the course stuff. Has the technologies are improve so the course materials should be.**
+* During the project we were exposed to several new technologies include: angular 2, ionic framework and cordova platform. Since no team member had experience with these technologies, we had to put aside some time dedicated to understand the manner of using them and how to tie them together, and bring the project to its final completed state.<br/>**We think that the course materials and course stuff should give more information about the technologies that the students is using, we felt that we learn more on how to write the project from YouTube videos then the course stuff. Has the technologies are improve so the course materials should be.**
+
 * Working with the client during the project we had suffered from misunderstanding and miscommunication with the client and the client requirements. It crucial to make sure that the client is know the scale of the project and that his requirements can be accomplish in the project time.
 
 #### The Ugly (Conclusions):
