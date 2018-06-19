@@ -90,6 +90,7 @@ For example:
 ### Development Process
 
 #### Iterations - During the product developments the team developed the product on iterations
+We decide in which iteration what should we do, how we do that, with which technology, plan it together and then dicide what will be in the iterations and who will do which part.
 Every iteration each team member had issue that he has to do. If the team member didn't finish the work that he had in the issue then he completes it on the next iteration and can get help by the other teammates.
 
 #### Branches - Every member had his own branch that he worked on
