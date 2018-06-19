@@ -80,15 +80,24 @@ For example:
 
 ### Team Spirit and Values
 
-* Team Spirit - The team spirit was very good, everyone of our team had a mission in every iteration and did his part. Many times we helped each other to solve development issues or bugs. We learned how to work in a team, we worked on the same code on the same time and it can cause problems, with the right technology (Git and GitHub) we could work together as a team and do it well without making any bugs to another team-mate.
+* Team Spirit - The team spirit was very good, everyone of our team had a mission in every iteration and did his part. Many times we helped each other to solve development issues or bugs. We learned how to work in a team, we worked on the same code on the same time and it can cause problems, with the right technology (Git and GitHub) we could work together as a team and do it well without making any bugs to another teammate.
 
-* Working on branches - To avoid bugs on another team-mate code, every development happend on seperate branch while the features on build, when the features are ready we merge the branch into the master branch. every time that someone start to develop a a new feature he uses the updated master and has the working best state of the product, with all the new working features.
 
-* Updating each-other - When a team-mate finished a job that he had to do, he tells our team what he finished, closed the issue on GitHub and help other team-mates on his private time. With the updated information the team can use all the features when they are ready and implement them in his branch fast as he can.
+* Updating each-other - When a teammate finished a job that he had to do, he tells our team what he finished, closed the issue on GitHub and help other teammates on his private time. With the updated information the team can use all the features when they are ready and implement them in his branch fast as he can.
 
-* Values - The values of the team were clear, help everytime that a team-mate needs help and get the same help when you need it. We are working on the same product, every team-mate success is success for our group.
+* Values - The values of the team were clear, help everytime that a teammate needs help and get the same help when you need it. We are working on the same product, every teammate success is success for our group.
 
 ### Development Process
+
+#### Iterations - During the product developments the team developed the product on iterations
+Every iteration each team member had issue that he has to do. If the team member didn't finish the work that he had in the issue then he completes it on the next iteration and can get help by the other teammates.
+
+#### Branches - Every member had his own branch that he worked on
+Working on branches - To avoid bugs on another teammate code, every development happend on seperate branch while the features on build, when the features are ready we merge the branch into the master branch. every time that someone start to develop a a new feature he uses the updated master and has the working best state of the product, with all the new working features.
+
+#### Keep 'Master' branch clean and work
+While every team member develop his part always the master branch has to be clean, work without bugs. every member notify all the team about any change that he does on the branch. In this way the master will always work well and anyone can start to develop from it.
+
 ### How is the system delivered to the customer
 The customer recieved an APK file for download the application to an Android phone, and a User Manual for with instruction to how installing the application and how to use the application and her functionallity in hebrew with screenshots of the different screens and functions of the application.
 <br/>
