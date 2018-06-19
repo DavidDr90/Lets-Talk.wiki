@@ -118,11 +118,11 @@ Team work. we always stayed in touch, helped each other, connected by mails, wha
 ### NOT Worked Well:
 At the beginning the communication with the client was a little slow. It took time for the client to respond to emails and phone calls so the progress was slower. And even after we set with the client and decide on what we should do and how the app will be, the requests we ask from the client, like pictures or audio files to the app, did not answer until the last month of the project.
 
-### What Next?
-As part of the client request our project is only the beginning of this app, the client will get all the necessary information we have in the open source code in github and the firebase storage and data base and could continue developing the app in the future.
-
 ### Course Summary:
 The course has given us knowledge and instruments in planning, designing and executing a project of this magnitude from its inception to a working production state. In the course we exposed to a various new technologies that was unfamiliar for us, we learn how to work as a team on a source control (git and github) environment in an appropriate way. We also learn how to work with a real client and how to match his request with the team ability and with the right technology tools for accomplish the project in time and with all the demands.
+
+### What Next?
+As part of the client request our project is only the beginning of this app, the client will get all the necessary information we have in the open source code in github and the firebase storage and data base and could continue developing the app in the future.
 
 ### Future plans for the product
 **We do not have any plans to continue the project in the future.** <br/>
