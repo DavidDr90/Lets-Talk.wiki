@@ -76,7 +76,6 @@ For example:
 * Test password restore issue.
 
 # Project Summery and Conclusions
-### Product Documentation
 
 ### Team Spirit and Values
 
@@ -87,7 +86,7 @@ For example:
 
 * Values - The values of the team were clear, help everytime that a teammate needs help and get the same help when you need it. We are working on the same product, every teammate success is success for our group.
 
-### Development Process
+### Development Process & Product Documentation
 _**screenshots od the main screens of the application:**_
 
 * sign in/up to the application
