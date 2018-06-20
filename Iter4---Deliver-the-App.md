@@ -86,7 +86,7 @@ For example:
 
 * Values - The values of the team were clear, help everytime that a teammate needs help and get the same help when you need it. We are working on the same product, every teammate success is success for our group.
 
-### Development Process & Product Documentation
+### Development Process
 _**screenshots od the main screens of the application:**_
 
 * sign in/up to the application
@@ -94,16 +94,24 @@ _**screenshots od the main screens of the application:**_
 ![sign up/in screen](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/appScreenShots/%E2%80%8F%E2%80%8Fsign.PNG)
 
 * home page
-![homePage screen](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/appScreenShots/homePage.png)<br/>
+
+![homePage screen](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/appScreenShots/homePage.png)
+<br/>
+
 * content of category
-![content of category screen](https://github.com/DavidDr90/LetsTalk/blob/master/Wiki%20Stuff/appScreenShots/categoryContent.png)
+
+![content of category screen](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/appScreenShots/categoryContent.png)
+
 * add phrase page
+
 ![add phrase screen](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/appScreenShots/uploadPhrase.png)
+
 * add category page
+
 ![add category page](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/appScreenShots/upload.png)
-<br/>
-_** How to install the application? **_
-<br/>
+
+_**How to install the application?**_
+
 Android devices: open your device setting->security->allow installation from unknown sources. then download the APK file of the application, and open it.
 <br/>IOS devices: the application will be available soon on the "app store". <br><br>
 
@@ -117,7 +125,9 @@ _**resistance to failures:**_
 * in case of wrong email/password, a proper toast message will display on the screen
 <br/><br/>
 _**security:**_
-the authentication service provided by FIREBASE, that have a high quality of security. also the database and the storage server supply by FIREBASE which provide a security service.
+
+The authentication service provided by FIREBASE, that have a high quality of security. also the database and the storage server supply by FIREBASE which provide a security service.
+
 
 
 #### Iterations - During the product developments the team developed the product on iterations
