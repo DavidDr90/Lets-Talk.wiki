@@ -123,7 +123,8 @@ _**resistance to failures:**_
 * In case of wrong photo URL, or wrong audio URL, a proper toast message will display on the screen.
 * In case of no internet connection, a proper toast message will display on the screen when the user try to use operations that need an internet connection.
 * in case of wrong email/password, a proper toast message will display on the screen
-<br/><br/>
+
+
 _**security:**_
 
 The authentication service provided by FIREBASE, that have a high quality of security. also the database and the storage server supply by FIREBASE which provide a security service.
