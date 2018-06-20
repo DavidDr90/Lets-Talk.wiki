@@ -38,7 +38,7 @@ Gives the user option to select picture from his phone gallery, search the net f
 While adding a new item, use the "play" button to make sure that the application reads the item's name correctly. For any mistakes, use the Punctuation keyboard on the screen and play it again. Repeat those actions until the application reads the word correctly.
 
 ### Found a bug, what should I do?
-Please contant us on our email address: donotreplay@dontgiveadamn.com, give a description of the problem, which set of actions cause the problem, add a screenshot (optional), and we will not fix it or give a fuck. Another option- open an "issue" on the application's Github page.
+Please contant us on our email address: lets.talk.1948@gmail.com, give a description of the problem, which set of actions cause the problem, add a screenshot (optional), and we will not fix it or give a fuck. Another option- open an "issue" on the application's Github page.
 
 
 ## Additional information for developments:
