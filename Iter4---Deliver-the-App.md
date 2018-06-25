@@ -146,7 +146,7 @@ The customer recieved an APK file for download the application to an Android pho
 <br/>
 link for the [user guide](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%9C%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9%20%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA.docx).
 <br/>
-**_TODO:_** link for the APK file.
+Link for the APK file: [Link](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/Lets-talk.apk).
 <br/>
 For download the application to IOS phones, the client need to upload the application to the app store of apple.
 ### Main lessons from the project
